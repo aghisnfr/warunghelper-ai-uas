@@ -23,3 +23,10 @@
  
 ## Video Demo
 * **Video Demo Aplikasi**: `[https://drive.google.com/file/d/1ZzTriN5_bsusiqyGAhMMfuGhiTaG1dM5/view?usp=drive_link]`
+
+## Tangkapan Layar & Workflow
+
+![Tangkapan Layar 1](./UAS-1.png)
+![Tangkapan Layar 2](./UAS-2.png)
+![Tangkapan Layar 3](./UAS-3.png)
+![Tangkapan Layar 4](./UAS-4.png)
