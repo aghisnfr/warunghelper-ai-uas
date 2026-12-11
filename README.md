@@ -20,3 +20,6 @@
 * **Arsitektur Statis Tanpa Database & Aman di Server Lokal**
   * **Fitur:** Berjalan murni sebagai aplikasi *frontend* statis (`index.html`) yang berkomunikasi dengan *webhook* n8n melalui `fetch()` dan dapat dijalankan di server lokal.
   * **Manfaat:** Memenuhi ketentuan tugas tanpa *database* eksternal serta praktis diuji dan didemonstrasikan.
+ 
+## Video Demo
+* **Video Demo Aplikasi**: `[https://drive.google.com/file/d/1ZzTriN5_bsusiqyGAhMMfuGhiTaG1dM5/view?usp=drive_link]`
