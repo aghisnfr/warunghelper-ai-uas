@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WarungHelper AI - Asisten Rekap Penjualan</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <div class="chat-wrapper">
+      <div class="chat-header">
+        <div>
+          <h1>WarungHelper AI</h1>
+          <p>Asisten Rekap Penjualan &amp; Komisi Warung Jajanan</p>
+        </div>
+        <div class="header-actions">
+          <button type="button" class="btn-ghost" id="newSessionBtn">Sesi Baru</button>
+        </div>
+      </div>
+
+      <div class="session-bar">
+        <span>Sesi aktif: <code id="activeSessionLabel">-</code></span>
+        <span id="txCountLabel">0 input transaksi</span>
+      </div>
+
+      <div class="chat-messages" id="chatMessages"></div>
+
+      <form class="chat-input-area" id="chatForm">
+        <input
+          type="text"
+          id="messageInput"
+          placeholder="Ketik transaksi warung..."
+          autocomplete="off"
+          required
+        />
+        <button type="submit" id="sendBtn">Kirim</button>
+      </form>
+    </div>
+
+    <aside class="history-panel">
+      <div class="history-header">
+        <h2>Riwayat Transaksi</h2>
+        <div class="history-header-actions">
+          <button type="button" class="btn-tool" id="toggleSelectBtn">Pilih</button>
+          <button type="button" class="btn-tool" id="clearAllHistoryBtn">Hapus Semua</button>
+        </div>
+      </div>
+
+      <div class="bulk-bar" id="bulkBar">
+        <span id="selectedCountLabel">0 dipilih</span>
+        <div class="bulk-actions">
+          <button type="button" class="btn-tool" id="selectAllBtn">Pilih Semua</button>
+          <button type="button" class="btn-delete-selected" id="deleteSelectedBtn" disabled>Hapus Terpilih</button>
+        </div>
+      </div>
+
+      <div class="history-list" id="historyList"></div>
+    </aside>
+  </div>
+
+  <!-- Modal Lihat Detail Riwayat -->
+  <div class="modal-backdrop" id="historyModal">
+    <div class="modal-box">
+      <div class="modal-header">
+        <h3 id="modalTitle">Detail Riwayat Transaksi</h3>
+        <button type="button" class="btn-mini" id="closeModalBtn">Tutup</button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+      <div class="modal-footer">
+        <button type="button" class="btn-mini primary" id="continueFromModalBtn">Lanjutkan &amp; Tambah Transaksi</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
