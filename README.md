@@ -18,9 +18,7 @@
 * **Manajemen Sesi, Riwayat & Penghapusan Lokal (`localStorage`)**
   * **Fitur:** Menyimpan riwayat sesi dan transaksi secara lokal di browser tanpa *database* eksternal, dilengkapi tombol **Sesi Baru**, **Lihat** detail riwayat, **Lanjut** sesi lama untuk menambah transaksi berikutnya, serta **Hapus** satuan per sesi, mode **Pilih** (**Pilih Semua** & **Hapus (N)**) untuk menghapus beberapa sesi sekaligus, dan **Hapus Semua**.
   * **Manfaat:** Memudahkan pelacakan catatan lama sekaligus menjaga riwayat tetap rapi dan bersih dari data uji coba atau catatan yang tidak terpakai.
-* **Arsitektur Statis Tanpa Database & Aman di Server Lokal**
-  * **Fitur:** Berjalan murni sebagai aplikasi *frontend* statis (`index.html`) yang berkomunikasi dengan *webhook* n8n melalui `fetch()` dan dapat dijalankan di server lokal.
-  * **Manfaat:** Memenuhi ketentuan tugas tanpa *database* eksternal serta praktis diuji dan didemonstrasikan.
+
 
 ---
 
