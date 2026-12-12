@@ -3,6 +3,7 @@
 **WarungHelper AI** adalah aplikasi web statis berbasis AI untuk membantu pencatatan dan rekapitulasi penjualan serta komisi warung jajanan. Aplikasi ini berjalan sebagai halaman statis (`index.html`) tanpa koneksi ke *database* eksternal, terhubung ke *workflow* n8n melalui *webhook*, dan menyimpan riwayat sesi secara lokal di browser menggunakan `localStorage`.
 
 ---
+
 ## Fitur dan Manfaat
 
 * **Rekap Transaksi Otomatis Berbasis AI**
@@ -20,13 +21,21 @@
 * **Arsitektur Statis Tanpa Database & Aman di Server Lokal**
   * **Fitur:** Berjalan murni sebagai aplikasi *frontend* statis (`index.html`) yang berkomunikasi dengan *webhook* n8n melalui `fetch()` dan dapat dijalankan di server lokal.
   * **Manfaat:** Memenuhi ketentuan tugas tanpa *database* eksternal serta praktis diuji dan didemonstrasikan.
- 
-## Video Demo
-* **Video Demo Aplikasi**: `[https://drive.google.com/file/d/1ZzTriN5_bsusiqyGAhMMfuGhiTaG1dM5/view?usp=drive_link]`
 
-## Tangkapan Layar & Workflow
+---
 
-![Tangkapan Layar 1](./UAS-1.png)
-![Tangkapan Layar 2](./UAS-2.png)
-![Tangkapan Layar 3](./UAS-3.png)
-![Tangkapan Layar 4](./UAS-4.png)
+## Foto & Video Demo
+
+* **Foto Workflow n8n**: <img width="1439" height="899" alt="UAS-1" src="https://github.com/user-attachments/assets/8efc5f4d-ae9a-4c71-9adb-b9433051f961" />
+
+* **Foto Tampilan Chat & Rekap Tabel**: <img width="1439" height="899" alt="UAS-2" src="https://github.com/user-attachments/assets/99348e46-5645-4b30-88c4-e76bd46edbc2" />
+  <img width="1439" height="899" alt="UAS-3" src="https://github.com/user-attachments/assets/bc2ccc26-8d6f-49b2-ac22-47f6124b525a" />
+
+* **Foto Riwayat Transaksi & Fitur Hapus**:
+   <img width="314" height="699" alt="UAS-4" src="https://github.com/user-attachments/assets/852b1f4b-fadd-4015-9ff1-54f32640b54b" />
+
+* **Video Demo Aplikasi**:
+
+https://github.com/user-attachments/assets/b0622d55-a7cd-4c62-ad4a-80a09fd1f1f7
+
+
